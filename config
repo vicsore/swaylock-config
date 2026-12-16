@@ -9,7 +9,6 @@ indicator-caps-lock
 hide-keyboard-layout
 
 # Default Ring
-indicator-idle-visible
 color=ffffff
 bs-hl-color=f38ba8
 indicator-radius=239
@@ -25,16 +24,24 @@ separator-color=1e90ff
 
 # Clear
 inside-clear-color=00000000
+line-clear-color=ffdf22
+ring-clear-color=ffdf22
 text-clear-color=1e90ff
 
 # Caps
 inside-caps-color=00000000
+line-caps-color=ffdf22
+ring-caps-color=ffdf22
 text-caps-color=1e90ff
 
 # Verify
 inside-ver-color=00000000
+line-ver-color=ffdf22
+ring-ver-color=ffdf22
 text-ver-color=1e90ff
 
 # Wrong
 inside-wrong-color=00000000
+line-wrong-color=ffdf22
+ring-wrong-color=ffdf22
 text-wrong-color=1e90ff
