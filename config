@@ -1,0 +1,32 @@
+show-failed-attempts
+
+# Background
+image=~/.config/swaylock/bg.png
+scaling=fill
+
+# Keyboard
+indicator-caps-lock
+hide-keyboard-layout
+
+# Default Ring
+indicator-idle-visible
+color=ffffff
+bs-hl-color=f38ba8
+indicator-radius=239
+indicator-thickness=5
+inside-color=00000000
+line-color=ffcf49
+ring-color=ffcf49
+
+# Keypress
+key-hl-color=1e90ff
+separator-color=1e90ff
+
+# Clear
+
+# Caps
+
+# Verify
+
+# Wrong
+
