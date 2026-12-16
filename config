@@ -11,6 +11,8 @@ hide-keyboard-layout
 # Default Ring
 color=ffffff
 bs-hl-color=f38ba8
+font=MesloLGL Nerd Font
+font-size=50
 indicator-radius=239
 indicator-thickness=5
 inside-color=00000000
@@ -29,10 +31,10 @@ ring-clear-color=ffdf22
 text-clear-color=1e90ff
 
 # Caps
-inside-caps-color=00000000
-line-caps-color=ffdf22
-ring-caps-color=ffdf22
-text-caps-color=1e90ff
+inside-caps-lock-color=00000000
+line-caps-lock-color=ffdf22
+ring-caps-lock-color=ffdf22
+text-caps-lock-color=1e90ff
 
 # Verify
 inside-ver-color=00000000
