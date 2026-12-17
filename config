@@ -10,7 +10,7 @@ hide-keyboard-layout
 
 # Default Ring
 color=ffffff
-bs-hl-color=f38ba8
+bs-hl-color=ff0000
 font=MesloLGL Nerd Font
 font-size=50
 indicator-radius=239
@@ -22,7 +22,7 @@ text-color=ffffff
 
 # Keypress
 key-hl-color=1e90ff
-separator-color=1e90ff
+separator-color=00000000
 
 # Clear
 inside-clear-color=00000000
@@ -31,6 +31,8 @@ ring-clear-color=00ff00
 text-clear-color=00ff00
 
 # Caps
+caps-lock-bs-hl-color=ff0000
+caps-lock-key-hl-color=1e90ff
 inside-caps-lock-color=00000000
 line-caps-lock-color=ff8000
 ring-caps-lock-color=ff8000
