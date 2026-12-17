@@ -5,6 +5,7 @@ image=~/.config/swaylock/bg.png
 scaling=fill
 
 # Keyboard
+indicator
 indicator-caps-lock
 hide-keyboard-layout
 
@@ -12,13 +13,13 @@ hide-keyboard-layout
 color=ffffff
 bs-hl-color=ff0000
 font=MesloLGL Nerd Font
-font-size=50
+font-size=60
 indicator-radius=239
 indicator-thickness=5
 inside-color=00000000
 line-color=00000000
 ring-color=00000000
-text-color=ffffff
+text-color=1e90ff
 
 # Keypress
 key-hl-color=1e90ff
@@ -49,3 +50,8 @@ inside-wrong-color=00000000
 line-wrong-color=ff0000
 ring-wrong-color=ff0000
 text-wrong-color=ff0000
+
+# Clock
+clock
+timestr=%H:%M
+datestr=
