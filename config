@@ -26,24 +26,24 @@ separator-color=1e90ff
 
 # Clear
 inside-clear-color=00000000
-line-clear-color=ffdf22
-ring-clear-color=ffdf22
-text-clear-color=1e90ff
+line-clear-color=00ff00
+ring-clear-color=00ff00
+text-clear-color=00ff00
 
 # Caps
 inside-caps-lock-color=00000000
-line-caps-lock-color=ffdf22
-ring-caps-lock-color=ffdf22
-text-caps-lock-color=1e90ff
+line-caps-lock-color=ff8000
+ring-caps-lock-color=ff8000
+text-caps-lock-color=ff8000
 
 # Verify
 inside-ver-color=00000000
-line-ver-color=ffdf22
-ring-ver-color=ffdf22
-text-ver-color=1e90ff
+line-ver-color=0000ff
+ring-ver-color=0000ff
+text-ver-color=0000ff
 
 # Wrong
 inside-wrong-color=00000000
-line-wrong-color=ffdf22
-ring-wrong-color=ffdf22
-text-wrong-color=1e90ff
+line-wrong-color=ff0000
+ring-wrong-color=ff0000
+text-wrong-color=ff0000
